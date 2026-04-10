@@ -1,0 +1,286 @@
+{
+    "log_entries": [
+        {
+            "timestamp": "2024-11-13T10:15:23.123Z",
+            "level": "INFO",
+            "message": "PhysioSafe Safety Engine v1.0 starting",
+            "module": "main",
+            "event": "system_start"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:23.456Z",
+            "level": "INFO",
+            "message": "Initializing camera",
+            "module": "pose_tracker",
+            "event": "camera_init"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:24.789Z",
+            "level": "INFO",
+            "message": "Camera initialized successfully on device 0",
+            "module": "pose_tracker",
+            "event": "camera_ready"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:24.891Z",
+            "level": "INFO",
+            "message": "Loading safety rules from config/safety_rules.json",
+            "module": "safety_rules",
+            "event": "config_load"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:24.923Z",
+            "level": "INFO",
+            "message": "Safety rules loaded: 8 rules active",
+            "module": "safety_rules",
+            "event": "rules_loaded",
+            "rules_count": 8
+        },
+        {
+            "timestamp": "2024-11-13T10:15:25.012Z",
+            "level": "INFO",
+            "message": "Starting pose tracking loop",
+            "module": "main",
+            "event": "tracking_start"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:25.345Z",
+            "level": "INFO",
+            "message": "Frame 1 - Pose detected",
+            "module": "pose_tracker",
+            "event": "pose_detected",
+            "frame_number": 1,
+            "confidence": 0.92,
+            "joints_detected": 17
+        },
+        {
+            "timestamp": "2024-11-13T10:15:25.567Z",
+            "level": "INFO",
+            "message": "Angles calculated",
+            "module": "angle_calculator",
+            "event": "angles_calculated",
+            "angles": {
+                "left_elbow": 45.2,
+                "right_elbow": 47.8,
+                "left_shoulder": 90.1,
+                "right_shoulder": 88.5,
+                "left_hip": 170.2,
+                "right_hip": 168.9,
+                "left_knee": 90.5,
+                "right_knee": 92.3
+            },
+            "processing_time_ms": 3.2
+        },
+        {
+            "timestamp": "2024-11-13T10:15:25.689Z",
+            "level": "INFO",
+            "message": "Safety evaluation: PASS",
+            "module": "safety_rules",
+            "event": "safety_evaluated",
+            "is_safe": true,
+            "safety_score": 1.0,
+            "violations": []
+        },
+        {
+            "timestamp": "2024-11-13T10:15:25.723Z",
+            "level": "INFO",
+            "message": "Signal generated: SAFE",
+            "module": "signal_generator",
+            "event": "signal_created",
+            "signal_type": "SAFE",
+            "priority": 0,
+            "action_required": "CONTINUE",
+            "processing_time_ms": 8.3
+        },
+        {
+            "timestamp": "2024-11-13T10:15:26.012Z",
+            "level": "INFO",
+            "message": "Frame 2 - Pose detected",
+            "module": "pose_tracker",
+            "event": "pose_detected",
+            "frame_number": 2,
+            "confidence": 0.91,
+            "joints_detected": 17
+        },
+        {
+            "timestamp": "2024-11-13T10:15:26.234Z",
+            "level": "INFO",
+            "message": "Angles calculated",
+            "module": "angle_calculator",
+            "event": "angles_calculated",
+            "angles": {
+                "left_elbow": 52.1,
+                "right_elbow": 49.3,
+                "left_shoulder": 92.4,
+                "right_shoulder": 89.1,
+                "left_hip": 168.5,
+                "right_hip": 170.1,
+                "left_knee": 95.3,
+                "right_knee": 91.8
+            },
+            "processing_time_ms": 2.9
+        },
+        {
+            "timestamp": "2024-11-13T10:15:26.356Z",
+            "level": "INFO",
+            "message": "Safety evaluation: PASS",
+            "module": "safety_rules",
+            "event": "safety_evaluated",
+            "is_safe": true,
+            "safety_score": 0.95,
+            "violations": []
+        },
+        {
+            "timestamp": "2024-11-13T10:15:26.389Z",
+            "level": "INFO",
+            "message": "Signal generated: SAFE",
+            "module": "signal_generator",
+            "event": "signal_created",
+            "signal_type": "SAFE",
+            "priority": 0,
+            "action_required": "CONTINUE",
+            "processing_time_ms": 7.9
+        },
+        {
+            "timestamp": "2024-11-13T10:15:27.123Z",
+            "level": "WARNING",
+            "message": "Frame 3 - Low confidence pose (0.65) - skipping angle calculation",
+            "module": "pose_tracker",
+            "event": "low_confidence",
+            "frame_number": 3,
+            "confidence": 0.65
+        },
+        {
+            "timestamp": "2024-11-13T10:15:27.456Z",
+            "level": "INFO",
+            "message": "Frame 4 - Pose detected",
+            "module": "pose_tracker",
+            "event": "pose_detected",
+            "frame_number": 4,
+            "confidence": 0.89,
+            "joints_detected": 17
+        },
+        {
+            "timestamp": "2024-11-13T10:15:27.678Z",
+            "level": "INFO",
+            "message": "Angles calculated",
+            "module": "angle_calculator",
+            "event": "angles_calculated",
+            "angles": {
+                "left_elbow": 48.3,
+                "right_elbow": 51.2,
+                "left_shoulder": 88.9,
+                "right_shoulder": 91.2,
+                "left_hip": 165.4,
+                "right_hip": 167.8,
+                "left_knee": 138.5,
+                "right_knee": 142.1
+            },
+            "processing_time_ms": 3.1
+        },
+        {
+            "timestamp": "2024-11-13T10:15:27.801Z",
+            "level": "WARNING",
+            "message": "Right knee angle 142.1 exceeds threshold 140.0",
+            "module": "safety_rules",
+            "event": "threshold_warning",
+            "joint": "right_knee",
+            "current_value": 142.1,
+            "threshold_value": 140.0,
+            "severity": "medium"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:27.834Z",
+            "level": "INFO",
+            "message": "Safety evaluation: WARNING",
+            "module": "safety_rules",
+            "event": "safety_evaluated",
+            "is_safe": false,
+            "safety_score": 0.70,
+            "violations": [
+                {
+                    "rule": "knee_angle",
+                    "joint": "right_knee",
+                    "current_value": 142.1,
+                    "threshold": 140.0,
+                    "severity": "medium"
+                }
+            ]
+        },
+        {
+            "timestamp": "2024-11-13T10:15:27.867Z",
+            "level": "INFO",
+            "message": "Signal generated: WARNING",
+            "module": "signal_generator",
+            "event": "signal_created",
+            "signal_type": "WARNING",
+            "priority": 2,
+            "action_required": "SLOW_DOWN",
+            "processing_time_ms": 10.2
+        },
+        {
+            "timestamp": "2024-11-13T10:15:28.234Z",
+            "level": "INFO",
+            "message": "Frame 5 - Pose detected",
+            "module": "pose_tracker",
+            "event": "pose_detected",
+            "frame_number": 5,
+            "confidence": 0.95,
+            "joints_detected": 17
+        },
+        {
+            "timestamp": "2024-11-13T10:15:28.456Z",
+            "level": "WARNING",
+            "message": "Left knee angle 155.0 exceeds critical threshold 140.0",
+            "module": "safety_rules",
+            "event": "threshold_critical",
+            "joint": "left_knee",
+            "current_value": 155.0,
+            "threshold_value": 140.0,
+            "severity": "high"
+        },
+        {
+            "timestamp": "2024-11-13T10:15:28.489Z",
+            "level": "INFO",
+            "message": "Safety evaluation: STOP",
+            "module": "safety_rules",
+            "event": "safety_evaluated",
+            "is_safe": false,
+            "safety_score": 0.25,
+            "violations": [
+                {
+                    "rule": "knee_angle_critical",
+                    "joint": "left_knee",
+                    "current_value": 155.0,
+                    "threshold": 140.0,
+                    "severity": "high"
+                }
+            ]
+        },
+        {
+            "timestamp": "2024-11-13T10:15:28.522Z",
+            "level": "ERROR",
+            "message": "Signal generated: STOP",
+            "module": "signal_generator",
+            "event": "signal_created",
+            "signal_type": "STOP",
+            "priority": 0,
+            "action_required": "STOP",
+            "processing_time_ms": 9.8
+        }
+    ],
+    "session_summary": {
+        "session_id": "session_001",
+        "start_time": "2024-11-13T10:15:23.123Z",
+        "end_time": "2024-11-13T10:15:28.522Z",
+        "total_frames": 5,
+        "frames_with_pose": 4,
+        "frames_skipped": 1,
+        "safe_signals": 2,
+        "warning_signals": 1,
+        "stop_signals": 1,
+        "caution_signals": 1,
+        "average_fps": 28.5,
+        "average_processing_time_ms": 7.86
+    }
+}
